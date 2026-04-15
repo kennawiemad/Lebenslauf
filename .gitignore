@@ -1,0 +1,7 @@
+# Große Bilddateien ausschließen
+*.jpg
+*.jpeg
+*.png
+
+# macOS
+.DS_Store
